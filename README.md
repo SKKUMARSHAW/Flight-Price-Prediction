@@ -14,8 +14,7 @@ This project focuses on developing a machine learning regression model to predic
 
 The project covers an end-to-end machine learning workflow, including data quality assessment, data cleaning, exploratory data analysis, feature engineering, model development, hyperparameter tuning, feature importance analysis, and business recommendations.
 
-**Project Name:** Flight Price Prediction  
-**Project Code:** PRCP-1025  
+**Project Name:** Flight Price Prediction   
 **Domain:** Aviation and Travel Analytics  
 **Problem Type:** Supervised Machine Learning — Regression  
 **Target Variable:** Price  
